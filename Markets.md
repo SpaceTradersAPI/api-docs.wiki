@@ -1,3 +1,5 @@
+Markets can be found at waypoints with the "MARKETPLACE" trait.
+
 Markets have three categorys of goods:
 * imports
 * exports
