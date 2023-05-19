@@ -9,6 +9,6 @@ Export goods get produced and the prices will go down over time.
 The goods that are in the exchange category dont change the amount or price by themselves, only player interactions change the price there.
 
 Goods should only be in exactly one category at a certain market at a time.
-All goods can be bought and sold. The profitability may vary tho ;)
+All goods can be bought and sold, the category does not matter. The profitability may vary tho ;)
 
 All goods traded at a market can be seen in the trade goods list.
