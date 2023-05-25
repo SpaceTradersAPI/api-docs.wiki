@@ -4,9 +4,17 @@ Spacetraders has a ratelimit that limits IP Adresses and Agents.
 If an Agent is running from multiple IPs to circumvent the ratelimit it wont increase the amount of requests that go through.  
 The same goes for multiple agents from one IP, then they have to share the same IP ratelimit.
 
+The rate limiter uses two distinct pools - a static pool and a burst pool.
+
+The static pool can handle up to 2 requests. If a request is made, a timer begins, and one second after the initial request, the pool refills to its maximum capacity of 2 requests, regardless of any subsequent requests within that second.
+
+When the static pool has been exhausted (i.e., it has handled its maximum of 2 requests), any subsequent requests are consumed from the burst pool.
+
+The burst pool can handle up to 10 requests. Similar to the static pool, if a request is made from this pool, a timer begins. After 10 seconds from the first request, the burst pool refills to its maximum capacity of 10 requests, irrespective of any further requests made within those 10 seconds.
+
+If all requests exceed the capacity of both pools (i.e., more than 2 requests for the static pool and more than 10 for the burst pool within their respective refill periods), an error will occur.
 
 ## Pools
-The ratelimit is split into two pools. A smaller one that refills after one second, and a bigger one that refills after 10 seconds.
 vars | static | burst | 
 --- | --- | --- | 
  duration | 1 | 10 | 
