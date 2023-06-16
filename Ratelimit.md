@@ -1,8 +1,8 @@
-# Ratelimits
-Spacetraders has a ratelimit that limits IP Adresses and Agents.
+# Rate limits
+Spacetraders has a rate limit that limits IP Addresses and Agents.
 
-If an Agent is running from multiple IPs to circumvent the ratelimit it wont increase the amount of requests that go through.  
-The same goes for multiple agents from one IP, then they have to share the same IP ratelimit.
+If an Agent is running from multiple IPs to circumvent the rate limit it wont increase the amount of requests that go through.  
+The same goes for multiple agents from one IP, then they have to share the same IP rate limit.
 
 The rate limiter uses two distinct pools - a static pool and a burst pool.
 
