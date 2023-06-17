@@ -11,11 +11,11 @@ d is the distance
 
 And the updated time formula
 
-|  mode   | multi |
-| ------- | --- |
-| CRUISE  | 15 | 
-| DRIFT   | 150 |
-| BURN    | 7.5 |
-| STEALTH | Unknown |
+|  mode   | in system multi | warp multi |
+| ------- | --- | --- |
+| CRUISE  | 15 | 20 | 
+| DRIFT   | 150 | 200 |
+| BURN    | 7.5 | Unknown |
+| STEALTH | Unknown | Unknown |
 
 $round(round(d)*{multi \over speed} + 15)$  
