@@ -19,3 +19,5 @@ And the updated time formula
 | STEALTH | Unknown | Unknown |
 
 $round(round(d)*{multi \over speed} + 15)$  
+
+Speed is part of the ship structure. See `ship.engine.speed`.
