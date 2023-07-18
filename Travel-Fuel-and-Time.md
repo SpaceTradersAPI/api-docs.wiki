@@ -24,6 +24,8 @@ The formula for travel time is given as $round(round(d)*{multiplier \over speed}
 | BURN    | 7.5 | 15 |
 | STEALTH | 30| 60 |
 
+Note: The formula above does not seem to describe the travel time for very short distances - further work is required here.
+
 Note: Warping requires a warp-drive.  Warp-drives have a maximum range given, although you are generally limited by the amount of fuel rather than the warp range.
 
 # Jump Cooldown
