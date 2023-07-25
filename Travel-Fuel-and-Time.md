@@ -24,7 +24,7 @@ The formula for travel time is given as $round(round(max(1,d))*{multiplier \over
 | BURN    | 7.5 | 15 |
 | STEALTH | 30| 60 |
 
-Note: Rounding a zero distance to 1 has not been exhaustively tested.
+Note: Rounding a zero distance to 1 has not been exhaustively tested (and is known to be wrong for Probes, for whom 0 at CRUISE = 22s, and 0 at BURN = 18s).
 
 Note: Warping requires a warp-drive.  Warp-drives have a maximum range given, although you are generally limited by the amount of fuel rather than the warp range.
 
