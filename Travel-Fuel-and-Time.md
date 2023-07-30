@@ -15,7 +15,7 @@ The formula for each Flight Mode is given below.  $d$ is the distance.  There is
 
 Travel Time for Navigating between waypoints within a system or Warping between systems is based on distance traveled and the flight mode.
 
-The formula for travel time is given as $round(round(max(1,d))*{multiplier \over speed} + 15)$ where $d$ is the distance, $speed$ is taken from `ship.engine.speed`, and $multiplier$ is taken from the table below.  Note: if the distance is zero, round this to 1.  The result is given as seconds.
+The formula for travel time is given as $floor(round(max(1,d))*{multiplier \over speed} + 15)$ where $d$ is the distance, $speed$ is taken from `ship.engine.speed`, and $multiplier$ is taken from the table below.  Note: if the distance is zero, round this to 1.  The result is given as seconds.
 
 |  Flight Mode| Navigation multiplier | Warp multiplier |
 | ------- | --- | --- |
@@ -24,7 +24,7 @@ The formula for travel time is given as $round(round(max(1,d))*{multiplier \over
 | BURN    | 7.5 | 15 |
 | STEALTH | 30| 60 |
 
-Note: Rounding a zero distance to 1 has not been exhaustively tested (and is known to be wrong for Probes, for whom 0 at CRUISE = 22s, and 0 at BURN = 18s).
+Note: Rounding a zero distance to 1 has not been exhaustively tested.
 
 Note: Warping requires a warp-drive.  Warp-drives have a maximum range given, although you are generally limited by the amount of fuel rather than the warp range.
 
