@@ -5,7 +5,7 @@ This is a page that list all the waypoint traits and their description (if known
 ## Waypoint Traits
 
 
-| waypoint\_trait\_symbol | waypoint\_trait\_name | waypoint\_trait\_description |
+| Symbol | Name | Description |
 | :--- | :--- | :--- |
 | ASH\_CLOUDS |  |  |
 | BARREN | Barren | A desolate world with little to no vegetation or water, presenting unique challenges for habitation and resource extraction. |
