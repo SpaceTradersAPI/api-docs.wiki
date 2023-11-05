@@ -19,12 +19,12 @@ The formula for travel time is given as $floor(round(max(1,d))*{multiplier \over
 
 |  Flight Mode| Navigation multiplier | Warp multiplier |
 | ------- | --- | --- |
-| CRUISE  | 15 | 30 | 
-| DRIFT   | 150 | 300 |
-| BURN    | 7.5 | 15 |
-| STEALTH | 30| 60 |
+| CRUISE  | 25 | 30* | 
+| DRIFT   | 250 | 300* |
+| BURN    | 7.5* | 15* |
+| STEALTH | 30* | 60* |
 
-Note: Rounding a zero distance to 1 has not been exhaustively tested.
+Note: Values with `*` have not been confirmed on 2.1 or later.
 
 Note: Warping requires a warp-drive.  Warp-drives have a maximum range given, although you are generally limited by the amount of fuel rather than the warp range.
 
