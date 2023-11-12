@@ -19,7 +19,7 @@ The formula for travel time is given as $floor(round(max(1,d))*{multiplier \over
 
 In JavaScript this would be:
 ```javascript
-Math.floor(Math.round(Math.max(1, dist)) * (multiplier / engineSpeed) + 15) * 1000
+Math.floor(Math.round(Math.max(1, dist)) * (multiplier / engineSpeed) + 15)
 ```
 
 
