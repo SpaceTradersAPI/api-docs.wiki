@@ -15,7 +15,7 @@ The formula for each Flight Mode is given below.  $d$ is the distance.  There is
 
 Travel Time for Navigating between waypoints within a system or Warping between systems is based on distance traveled and the flight mode.
 
-The formula for travel time is given as $floor(round(max(1,d))*{multiplier \over speed} + 15)$ where $d$ is the distance, $speed$ is taken from `ship.engine.speed`, and $multiplier$ is taken from the table below.  Note: if the distance is zero, round this to 1.  The result is given as seconds.  This means speed is linear with distance, except for the 15 second addition to every flight.
+The formula for travel time is given as $floor(round(max(1,d))*{multiplier \over speed} + 15)$ where $d$ is the distance, $speed$ is taken from `ship.engine.speed`, and $multiplier$ is taken from the table below.  Note: if the distance is zero, round this to 1.  The result is given as seconds.  This means travel speed is constant over the distance, if ignoring the 15 second addition to every flight. Shorter flights are 'penalized' more with the 15 second addition.
 
 In JavaScript this would be:
 ```javascript
