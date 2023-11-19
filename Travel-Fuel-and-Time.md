@@ -29,7 +29,7 @@ Math.floor(Math.round(Math.max(1, dist)) * (multiplier / engineSpeed) + 15)
 | ------- | --- | --- |
 | CRUISE  | 25 | 30* | 
 | DRIFT   | 250 | 300* |
-| BURN    | 12.5 | 15* |
+| BURN    | 12.5 (CRUISE/2) | 15* |
 | STEALTH | 30* | 60* |
 
 Note: Values with `*` have not been confirmed on 2.1 or later.
