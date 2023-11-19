@@ -16,7 +16,7 @@ The following ship types are known
 | SHIP_REFINING_FREIGHTER | Refining Freighter | A large cargo ship designed specifically for refining raw materials. Equipped with a powerful reactor and space for large modules, the refining freighter is a versatile and convenient tool for industrial operations in remote or difficult-to-reach locations.                                                                                                                                                                                                                                                                                                                                | Frame Heavy Freighter | Fusion Reactor I   | Ion Drive II    | Rotary Cannon x2, Missile Launcher x1               | Cargo Hold x4, Crew Quarters x4, Ore Refinery x1                                        |
 
 
-Seen in starting system on 2023-11-19:
+# Shipyard Listings (seen in starting system on 2023-11-19)
 
 ```json
 [
