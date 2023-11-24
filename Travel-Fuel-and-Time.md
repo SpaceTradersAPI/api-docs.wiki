@@ -8,7 +8,7 @@ The formula for each Flight Mode is given below.  $d$ is the distance.  There is
 | ---- | ---- |
 |  CRUISE  | $round(d)$  | 
 |  DRIFT   | $1$  | 
-|   BURN   | $2round(d)$ | 
+|   BURN   | $2 * round(d)$ | 
 | STEALTH  | $d$  | 
 
 # Travel Time
