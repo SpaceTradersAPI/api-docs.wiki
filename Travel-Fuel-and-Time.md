@@ -51,4 +51,6 @@ The distance between systems and waypoints can be calculated using the Euclidean
 The formula is given as 
 $\sqrt{(x1-x2)^2 + (y1-y2)^2}$
 
+Generally, in the travel time and fuel calculations, this value is always rounded before it is used.
+
 _Notes: The above has been compiled from information supplied by our discord users_
