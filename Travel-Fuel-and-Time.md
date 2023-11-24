@@ -6,9 +6,9 @@ The formula for each Flight Mode is given below.  $d$ is the distance.  There is
 
 | Flight Mode| Fuel Cost |
 | ---- | ---- |
-|  CRUISE  | $d$  | 
+|  CRUISE  | $round(d)$  | 
 |  DRIFT   | $1$  | 
-|   BURN   | $2d$ | 
+|   BURN   | $2round(d)$ | 
 | STEALTH  | $d$  | 
 
 # Travel Time
