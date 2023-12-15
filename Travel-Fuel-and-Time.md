@@ -27,9 +27,9 @@ Math.round(Math.round(Math.max(1, dist)) * (multiplier / engineSpeed) + 15)
 
 |  Flight Mode| Navigation multiplier | Warp multiplier |
 | ------- | --- | --- |
-| CRUISE  | 25 | 30* | 
+| CRUISE  | 25 | 50 | 
 | DRIFT   | 250 | 300* |
-| BURN    | 12.5 (CRUISE/2) | 15* |
+| BURN    | 12.5 (CRUISE/2) | 25* |
 | STEALTH | 30* | 60* |
 
 Note: Values with `*` have not been confirmed on 2.1 or later.
