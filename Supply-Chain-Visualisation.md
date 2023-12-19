@@ -1,5 +1,3 @@
-# Supply Chain
-
 Based on the data from [@eseidel](https://github.com/eseidel/space_traders/blob/main/packages/cli/static_data/exports.json)
 
 ## ADVANCED_CIRCUITRY
