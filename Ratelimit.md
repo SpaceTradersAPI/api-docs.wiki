@@ -10,15 +10,15 @@ The static pool can handle up to 2 requests. If a request is made, a timer begin
 
 When the static pool has been exhausted (i.e., it has handled its maximum of 2 requests), any subsequent requests are consumed from the burst pool.
 
-The burst pool can handle up to 10 requests. Similar to the static pool, if a request is made from this pool, a timer begins. After 10 seconds from the first request, the burst pool refills to its maximum capacity of 10 requests, irrespective of any further requests made within those 10 seconds.
+The burst pool can handle up to 30 requests. Similar to the static pool, if a request is made from this pool, a timer begins. After 60 seconds from the first request, the burst pool refills to its maximum capacity of 30 requests, irrespective of any further requests made within those 60 seconds.
 
-If all requests exceed the capacity of both pools (i.e., more than 2 requests for the static pool and more than 10 for the burst pool within their respective refill periods), an error will occur.
+If all requests exceed the capacity of both pools (i.e., more than 2 requests for the static pool and more than 30 for the burst pool within their respective refill periods), an error will occur.
 
 ## Pools
 vars | static | burst | 
 --- | --- | --- | 
- duration | 1 | 10 | 
- points | 2 | 10 |
+ duration | 1 | 60 | 
+ points | 2 | 30 |
  priority | x |  |
 
 ## Priority
