@@ -40,7 +40,7 @@ Note: Warping requires a warp-drive.  Warp-drives have a maximum range given, al
 
 Jumping between systems is instantaneous, but incurs a Cooldown.  Any ship can jump between systems where there is a Jump Gate connection at both ends.  Ships with Jump Drives are able to jump between systems without Jump Gates, although this requires Antimatter as Fuel.
 
-The Jump Cooldown is calculated as $60 + round(d)$, where $d$ is the distance between the systems.
+The Jump Cooldown is calculated as $round(15 + 0.3 * d)$, where $d$ is the distance between the systems.
 
 Note: you can Navigate or Warp straight away after Jumping - but you need to wait until your Cooldown has finished before jumping again.
 
